@@ -1,0 +1,30 @@
+Here is your summarized Stock Sentiment Analysis based on today's news data:
+
+---
+
+### 1. The Stocks Mentioned Today
+* **Indian Equities / Banking Sector:** State Bank of India (SBI), Axis Bank, HDFC Bank, ICICI Bank, Infosys, Wipro, NTPC, Reliance, L&T, Zydus Lifesciences, Narayana Hrudayalaya, IndiGo, IDFC First Bank, IREDA, HFCL, Rashi Peripherals, RailTel Corporation of India.
+* **Global Equities / Tech / Crypto:** Nvidia (NVDA), Microsoft (MSFT), Moderna, SanDisk, Dell Technologies, Micron Technology, Palo Alto Networks, Bloom Energy, Marathon Petroleum, CrowdStrike, Fortinet, Valero Energy, Advanced Micro Devices (AMD), Trump Media (TMTG), Twenty One Capital, Metaplanet, Bitcoin (BTC), Ether, Solana, XRP.
+
+---
+
+### 2. Stocks with Bad Sentiment
+* **Nvidia (NVDA):** Plunged more than 40% from its all-time high set in early October, officially entering bear market territory and leading tech stock losses.
+* **Microsoft (MSFT):** Shares dropped 8.7% in a week, wiping out roughly $320 billion from its market cap—surpassing Nvidia's dollar-value market loss.
+* **IREDA, HFCL, Rashi Peripherals, and RailTel:** Technical analysis points to active downtrends, heavy resistances, and strong risks of further declines, with analysts explicitly advising investors to "accept the loss and get out."
+* **Bitcoin (BTC) & Crypto-Related Equities (e.g., Twenty One Capital, Trump Media):** Suffered steep corrections (Bitcoin dropping nearly 15% below $42K before a modest rebound) amid leveraged liquidations, wallet-security scares, and forced funding/margin calls.
+
+---
+
+### 3. Stocks with Good Sentiment
+* **Moderna:** Surged an astonishing 759.07% year-to-date, leading the pack of top-performing S&P 500 stocks in 2026.
+* **IDFC First Bank:** Received a massive capital raise of ₹7,500 crore led by the Abu Dhabi Investment Authority (ADIA), boosting its capital adequacy ratio to 16.68% and signaling strong institutional backing.
+* **HDFC Bank & ICICI Bank:** Benefited from strong domestic institutional buying and led market recoveries following RBI policy shifts.
+* **Other Top S&P 500 Gainers:** SanDisk, Dell Technologies, Micron Technology, and Palo Alto Networks, all of which posted triple-digit percentage gains over the past year.
+
+---
+
+### 4. Stocks to Keep an Eye On
+1. **IDFC First Bank:** With fresh capital injections and an improved capital adequacy ratio, keep a close watch to see if operational leverage translates to sustained mid-term growth.
+2. **Nvidia (NVDA) & Microsoft (MSFT):** These tech heavyweights are facing heavy corrections. Monitor them for signs of stabilization or trend reversal, as they represent prime bounce-back candidates if broader tech sentiment recovers.
+3. **IndiGo:** Continues to navigate high jet fuel dynamics alongside intensifying market competition, making it a critical stock to watch within the aviation space.
