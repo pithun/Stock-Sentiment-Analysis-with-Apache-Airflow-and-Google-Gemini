@@ -1,0 +1,35 @@
+As your Stock Sentiment Analyst, I have reviewed today’s news data and organized the key insights into a clean, actionable summary for your investment decisions.
+
+---
+
+### 1. The Stocks & Tickers Mentioned Today
+*   **Nvidia (NVDA)** – Mentioned regarding price predictions, recent sell-offs, and pressure on AI stocks.
+*   **Trump Media & Technology Group / Truth Social** – Mentioned regarding financial moves, bitcoin-backed loans, and margin calls.
+*   **Broadcom** – Mentioned regarding its performance and being stuck in a bear market.
+*   **Nike (NKE)** – Mentioned regarding a significant drop from its multi-year peak.
+*   **Eli Lilly & Johnson & Johnson (J&J)** – Mentioned regarding upcoming investor days.
+*   **Dollar General** – Mentioned in retail strategy discussions.
+
+*(Note: Broad market indices like the **S&P 500 (SNPINDEX: ^GSPC)**, **Nasdaq**, and **NYSE Arca** were also widely referenced concerning macro volatility and the shift to 23/5 trading).*
+
+---
+
+### 2. Stocks with a Bad Sentiment 🔴
+*   **Nvidia (NVDA):** Facing downward pressure, a recent 7.8% single-day tank, and trading roughly 43% below its 52-week highs amid a cooling AI sector.
+*   **Nike (NKE):** Experiencing severe bearish sentiment, with shares down about 80% from their five-year peak, cautioning value investors.
+*   **Broadcom:** Sentiment is weighed down as the stock remains stuck in a bear market, falling 35% from its year-to-date highs alongside other tech/AI peers.
+*   **Trump Media & Technology Group:** Experiencing negative financial pressure after facing a margin call requiring an extra $25 million payout due to plunging bitcoin values used as collateral.
+
+---
+
+### 3. Stocks with a Good Sentiment 🟢
+*   *None of the individual equities mentioned today carried explicitly bullish or positive news sentiment.* The broader market is currently experiencing macro-level fear, caution, and anxiety regarding economic cooling, job market slowdowns, and crypto/AI corrections. 
+
+---
+
+### 4. Stocks to Keep an Eye On 👁️‍🗨️
+1.  **Nvidia (NVDA):** As an AI bellwether, NVDA's volatility heavily influences the wider tech sector. Keep an eye on it to see if it finds a solid support level or if the "AI bubble cooling" trend deepens.
+2.  **Eli Lilly & Johnson & Johnson (J&J):** Both companies have upcoming **investor days**. These events often serve as major catalysts that can dictate short-to-medium-term price action, especially in a defensive sector like healthcare while the broader market faces macroeconomic uncertainty.
+3.  **Nike (NKE):** Keep on your watchlist simply to monitor if value investors finally step in or if the prolonged downtrend continues. 
+
+*Disclaimer: This analysis is based on aggregated news data and is for informational purposes only. Always perform your own due diligence before making investment decisions.*
