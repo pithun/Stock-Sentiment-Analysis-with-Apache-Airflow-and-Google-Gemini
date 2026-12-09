@@ -1,0 +1,38 @@
+Here is your daily stock sentiment analysis and investment report based on the provided news data:
+
+---
+
+### 1. The Stocks Mentioned Today
+* **Apple (AAPL)**
+* **Nvidia (NVDA)**
+* **Build-A-Bear Workshop (BBBY / Stuffed-toy retailer)**
+* **State Bank of India / SBI** *(Trending mention)*
+* **Axis Bank** *(Trending mention)*
+* **HDFC Bank** *(Trending mention)*
+* **Infosys** *(Trending mention)*
+* **Wipro** *(Trending mention)*
+* **NTPC** *(Trending mention)*
+* **Data Patterns**
+
+*(Note: Broad market indices and sectors like the S&P 500, Dow Jones, Nasdaq, and IT stocks were also heavily referenced).*
+
+---
+
+### 2. Stocks with Bad Sentiment
+* **Nvidia (NVDA):** Described as "dead weight" in portfolio performance, wavering amid broader tech sell-offs, facing company turmoil, and contributing to a recent swoon in the stock market and S&P 500 declines.
+* **Build-A-Bear Workshop:** Suffered a 33% plunge to a four-year low after earnings showed pre-tax income more than halved. Management cut full-year revenue and profit guidance, losing credibility with investors amid heavy retail headwinds and AI squeezing e-commerce search traffic.
+
+---
+
+### 3. Stocks with Good Sentiment
+* **Data Patterns:** Noted as being up 11% while broader indices experienced fluctuating conditions.
+* **Apple (AAPL):** Highlighted positively for carrying portfolio performance well over the year compared to lagging tech peers.
+
+---
+
+### 4. Stocks to Keep an Eye On
+* **Nvidia (NVDA) & AI-Related Stocks:** With high-profile institutional entities like Florida’s public pension fund trimming tech holdings due to high valuations and AI concentration risks, alongside the Federal Reserve's looming interest rate decisions, NVDA and the broader AI sector remain highly volatile. Watching how they react to upcoming macroeconomic data is critical.
+* **Build-A-Bear Workshop:** Despite weak earnings and lowered guidance, legendary "Big Short" investor Michael Burry is heavily betting on a turnaround, taking a significant stake. For risk-tolerant investors looking for deeply discounted value plays with potential international growth, this stock warrants close monitoring. 
+
+---
+*Disclaimer: This summary is based on aggregated news data and does not constitute formal financial advice. Always perform your own due diligence before making investment decisions.*
