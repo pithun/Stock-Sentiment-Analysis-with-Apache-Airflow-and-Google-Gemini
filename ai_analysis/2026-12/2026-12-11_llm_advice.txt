@@ -1,0 +1,54 @@
+Here is your Stock Sentiment Analysis based on today's news data, formatted for quick and actionable insights:
+
+---
+
+### 1. The Stocks Mentioned Today
+* **Nvidia** (NVDA)
+* **CoreWeave**
+* **Oracle**
+* **SK Hynix**
+* **Samsung Electronics**
+* **TSMC (Taiwan Semiconductor Manufacturing Company)**
+* **Caterpillar** (CAT)
+* **Nebius**
+* **AMD**
+* **Intel**
+* **Meta** (META)
+* **Tesla** (TSLA)
+* **Axis Bank** 
+
+*(Note: Broad indexes and cryptocurrencies like Bitcoin, the S&P 500, Nasdaq, Taiex, and Kospi were also heavily discussed in relation to the market sell-off).*
+
+---
+
+### 2. Stocks with Bad Sentiment
+The majority of today’s news points to a widespread, negative sentiment across tech and AI infrastructure stocks, driven by a hawkish Federal Reserve, rising borrowing costs, and growing panic over AI debt funding crunches. 
+
+* **Nvidia:** Pummeled by executive conduct scandals, investigations, and a massive drop in share price (down over 30–48% from recent peaks) alongside the broader tech sell-off.
+* **CoreWeave & Nebius:** CoreWeave bonds slipped into junk territory and shares dropped amid broader market distress and equity offerings; Nebius lost nearly 10%.
+* **SK Hynix & Samsung Electronics:** Suffered sharp drops (down 8.1% and 5.9%, respectively) amid the Asian market sell-off tied to AI infrastructure financing jitters.
+* **AMD & Intel:** Both dropped around 7% following the cascading losses triggered by data center financing pauses (such as the Nscale project).
+* **Caterpillar:** Fell nearly 8% in the wake of mounting fears over the data center and AI buildout slowdowns.
+* **Oracle & Meta:** Facing mounting credit default swap pressures and heavy debt reliance to fund the expensive AI race.
+* **Tesla:** Noted for sharp pullbacks following elevated capital expenditure plans in a high-interest-rate environment.
+
+---
+
+### 3. Stocks with Good Sentiment
+While the overall market sentiment is overwhelmingly fearful and risk-off, a few bright spots managed to stand out:
+
+* **Axis Bank:** Mentioned as leading a regional market rally (alongside TMPV) as select markets shrugged off the broader IT/tech rout.
+* **Micron Technology:** Highlighted by *The Motley Fool* as defying broader tech market gravity with an 11% surge despite warnings of more rate hikes.
+
+---
+
+### 4. Stocks to Keep an Eye On (Analyst Watchlist)
+
+As your Stock Sentiment Analyst, I advise keeping a close eye on the following:
+
+1. **Nvidia (NVDA):** 
+   * *Why:* It is essentially the "central bank of AI." Between leadership drama, executive compensation shakeups, and its heavy financial backing of data center developers (like the paused Nscale project), Nvidia remains the ultimate bellwether for the entire AI trade. Watch to see if it can establish a technical bottom or if regulatory and funding pressures push it lower.
+2. **CoreWeave:** 
+   * *Why:* As a high-profile neocloud infrastructure provider dealing with junk-territory bond pricing and critical financing announcements ($9.5B funding packages), CoreWeave will serve as the primary indicator for whether smaller AI-backed infrastructure players can survive a high-interest-rate credit crunch.
+3. **SK Hynix & Samsung Electronics:** 
+   * *Why:* Being the world's top memory chip makers, their steep declines signal real-time shifts in hardware demand. If bargain hunters step in or if demand projections hold steady, these Asian bellwethers will likely lead any market recovery.
