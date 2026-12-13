@@ -1,0 +1,32 @@
+Hello! As your Stock Sentiment Analyst, I have reviewed today’s market news, earnings reports, and macroeconomic updates. Here is the summarized breakdown of the stock market sentiment and investment outlook.
+
+---
+
+### 1. The Stocks & Assets Mentioned Today
+* **Equities & Indices:** Nvidia ($NVDA), Tesla ($TSLA), Microsoft ($MSFT), Nasdaq Inc. ($NDAQ), Apple ($AAPL), Chrysler, Meta ($META), Snap ($SNAP), Berkshire Hathaway ($BRK.A/$BRK.B), Oracle ($ORCL), Urban Outfitters ($URBN), Whole Foods, Sears, Hewlett-Packard, Kinder Morgan, Oando Plc, Dangote Cement, BUA Cement, Jaiz Bank, Guaranty Trust Holding Company, FCMB Group, Zenith Bank, International Energy Insurance, Academy Press, DAAR Communications, Thomas Wyatt Nigeria, Multiverse Mining and Exploration, and major market indices (S&P 500, Nasdaq Composite, Dow Jones Industrial Average).
+* **ETFs:** SOXX, SMH, AIQ, CHAT, BOTZ.
+* **Commodities & Cryptocurrencies:** Bitcoin, Gold, Copper, Oil.
+
+---
+
+### 2. Stocks/Sectors with Bad Sentiment 🔴
+* **Nvidia ($NVDA) & AI Infrastructure:** Sentiment took a hit due to an ongoing congressional investigation involving its CEO Jensen Huang, a broader selloff in AI stocks, and infrastructure financing strains (such as Nvidia-backed Nscale pausing data center construction). Nvidia shares recently dropped around 5.5%.
+* **Broader US Equities & Indices (S&P 500, Nasdaq, Dow Jones):** Suffered a steep selloff following aggressive interest rate hikes and hawkish projections from the Federal Reserve (led by Chair Kevin Warsh) amid stubbornly high inflation (CPI at 3.7%). 
+* **Microsoft ($MSFT):** Analysts are turning increasingly bearish, noting the stock is selling off harder than the broader market as it seemingly loses ground to competitors.
+* **Nigerian Exchange (NGX) Equities:** The local market experienced a severe bearish week with market capitalisation dropping by over N13.8 trillion, weighed down by declining crude oil prices, political uncertainty ahead of the 2027 elections, and dwindling foreign reserves. Industrial goods and building materials (e.g., Dangote Cement, BUA Cement) saw sharp double-digit pullbacks.
+
+---
+
+### 3. Stocks/Sectors with Good Sentiment 🟢
+* **Semiconductor-Focused ETFs (SOXX & SMH):** Outperforming broader fund categories with solid year-to-date gains (SOXX up over 29%, SMH up over 16%), showing resilience compared to lagging AI-themed robotics funds.
+* **Safe-Haven Assets:** The U.S. dollar rallied to touch its highest level since early 2025 as investors fled equities, while gold held near three-week highs.
+* **Select Niche/Banking Equities (Nigeria):** Despite the broader NGX downturn, certain financial and insurance names like International Energy Insurance (+14.37%), Jaiz Bank, and Zenith Bank bucked the trend with positive gains.
+
+---
+
+### 4. Stocks to Keep an Eye On 👁️
+1. **Nvidia ($NVDA):** While facing temporary regulatory scrutiny, leadership changes, and macroeconomic headwinds, Nvidia remains the undisputed bellwether for the multi-trillion-dollar AI infrastructure boom. Watch for stabilization points as the dust settles on executive salary restructurings and sector-wide cash crunches.
+2. **Tesla ($TSLA):** Highlighted by aggressive future growth models pointing toward massive robotaxi scaling by late 2027/2028. If Tesla successfully scales autonomous fleets and FSD adoption, it presents a massive high-reward long-term setup—though execution risk remains high.
+3. **Microsoft ($MSFT):** Worth monitoring closely as analysts turn bearish. If the selloff deepens further than the broader market, it could present an attractive entry point for a tech juggernaut, provided it successfully defends its AI and cloud competitive moat. 
+
+*Disclaimer: This summary is for informational and educational purposes only and does not constitute formal financial advice. Always conduct your own due diligence before making investment decisions.*
