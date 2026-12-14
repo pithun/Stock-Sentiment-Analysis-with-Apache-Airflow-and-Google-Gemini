@@ -1,0 +1,46 @@
+As a Stock Sentiment Analyst, here is a summarized breakdown of today's news data, stock sentiments, and investment advice.
+
+---
+
+### 1. The Stocks Mentioned Today
+* **Nvidia (NVDA)** – Mentioned regarding market intrigue, congressional hearings, supply chain impacts, and outlook debates heading into 2027.
+* **GoPro (GPRO)** – Mentioned regarding an upcoming shareholder vote on a buyout/merger deal with Action Acquisition LLC, reverse stock splits, and financial distress.
+* **Marriott International (MAR)** & **Prism / Oyo** – Mentioned due to Marriott bidding for a small stake in Prism's IPO.
+* **Mangmi** – Mentioned regarding the launch of their new Air X Pro handheld device.
+* **Goldman Sachs (GS)** & **Morgan Stanley (MS)** – Mentioned as part of the broader banking sector slump, with shares down heavily and entering bear markets.
+* **Broadcom (AVGO)** – Mentioned alongside Nvidia regarding AI semiconductor investments.
+* **Synopsys (SNPS)** – Mentioned for reporting strong Q4 revenue ($2.6 billion) despite historical stock lag.
+* **Barclays (BCS)** – Mentioned regarding multi-year gains followed by a recent pullback and valuation questions.
+* **Applied Materials (AMAT)** – Mentioned for incredible demand and growth driven by semiconductor equipment shortages and market share gains.
+* **Others/Indices mentioned broadly:** SBI, Axis Bank, HDFC Bank, Infosys, Wipro, NTPC, Apple (AirPods/MacBook), Bitcoin, S&P 500, Dow Jones, Nasdaq 100, and various high-yield fixed-income ETFs.
+
+---
+
+### 2. Stocks with Bad Sentiment
+* **GoPro (GPRO):** Sentiment is severely negative. The company is facing falling revenues, recurring operating losses, a going-concern warning, and a desperate merger/buyout scenario well below past pricing levels to avoid potential bankruptcy.
+* **Goldman Sachs (GS) & Morgan Stanley (MS) / Major Banks:** Sentiment is bearish. Big bank stocks have plunged over 20% from their summer highs into bear market territory, weighed down by high interest rates, slowing lending, and shaky AI-related loans.
+* **Nvidia (NVDA):** Sentiment is mixed-to-negative in the short term, dealing with congressional hearing scandals, supply chain ripples, and analysts questioning whether it will underperform the market over the next 12 months.
+
+---
+
+### 3. Stocks with Good Sentiment
+* **Synopsys (SNPS):** Sentiment is positive following a strong fiscal fourth-quarter earnings report showing $2.6 billion in revenue, setting up a potential breakout.
+* **Applied Materials (AMAT):** Sentiment is very positive, driven by massive demand for its semiconductor manufacturing equipment, tight supply conditions, and accelerating growth.
+* **Marriott International (MAR):** Sentiment is cautiously positive as it strategically positions itself with a small stake in Prism/Oyo's IPO to gain insights into international hotel technology and networks.
+
+---
+
+### 4. Stocks to Keep an Eye On (Investment Advice)
+
+* **Applied Materials (AMAT) — *Watch List: Bullish Opportunity*:** 
+  With high demand for semiconductor manufacturing equipment and solid market share gains, AMAT is well-positioned in the hardware/AI infrastructure space. Keep an eye on it for potential outperformance as the tech sector seeks out fundamentally sound equipment providers.
+
+* **Synopsys (SNPS) — *Watch List: Breakout Candidate*:** 
+  Despite lagging the broader market over the last five years, SNPS just delivered a stellar Q4 revenue report. The disconnect between its strong business growth and its lagging stock price creates a compelling setup for a potential breakout in 2027.
+
+* **Nvidia (NVDA) — *Watch List: High Volatility / Wait-and-See*:** 
+  While short-term regulatory and market pressures are causing turbulence, Nvidia remains at the epicenter of the AI trade. Watch how it handles congressional scrutiny and whether current pullbacks offer a more attractive long-term entry point before making a move.
+
+* **Avoid / Exercise Extreme Caution: GoPro (GPRO) & Major Bank Stocks (GS, MS)**
+  * **GoPro** is a high-risk special situation heading into a make-or-break shareholder vote and potential restructuring/liquidation risks. 
+  * **Major Banks** are currently suffering from a severe macro squeeze (high rates, high-risk loan exposure to the AI sector, and entering bear territory). Wait for clear signs of macro stabilization before deploying capital here.
