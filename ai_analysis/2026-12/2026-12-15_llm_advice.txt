@@ -1,0 +1,47 @@
+Here is your Stock Sentiment Analysis based on today’s news data, structured for clear and actionable insights:
+
+---
+
+### 1. Stocks and Entities Mentioned Today
+* **Indian Indices & Markets:** Sensex, Nifty 50, GIFT Nifty, BSE, NSE
+* **Banking & Financials:** State Bank of India (SBI), Axis Bank, HDFC Bank, Kotak Mahindra Bank, IndusInd Bank, Indian Bank, City Union Bank, AU Small Finance Bank, Ujjivan Small Finance Bank, Bank of Baroda, Fedbank, JM Financial, Angel One, Motilal Oswal
+* **IT & Technology:** Infosys, Wipro, HCLTech, Tech Mahindra, TCS, MphasiS, Coforge, Hexaware Technologies, L&T Technology Services (LTTS)
+* **Energy, Infrastructure & Industrials:** NTPC, Power Grid, Reliance Industries, Adani Ports, Larsen & Toubro (L&T), Kalpataru Projects International (KPIL), Welspun Corp, Welspun Living, Alkem Laboratories, Tata Steel, Jindal Steel / JSW Steel, ONGC, Coal India, Acme Solar, PNC Infratech, Ultratech
+* **Automotive & Auto Ancillaries:** TVS Motor, Eicher Motors, Maruti, Sona BLW, Bharat Forge, Elgi Equipments, Minda Corporation, Tata AutoComp
+* **Healthcare & Pharma:** Sun Pharma, SBI Life, HDFC Life, Mankind Pharma, Apollo Hospitals, Wockhardt, Alkem Wellness, Ujin Pharma, Dr. Lal Path Labs, Aarti Pharmalabs
+* **Consumer Goods, Retail & Travel:** Trent, Bajaj Finance, Tata Consumer, Avenue Supermarts (DMART), Sapphire Foods, Devyani International, Patanjali, Vishal Mega Mart, Yatra Online, Le Travenues Technology (ixigo), WeWork India
+* **Global Tech & Crypto:** Nvidia, Oracle, Bitcoin (BTC), Ethereum (ETH), Skydive / OpenAI
+
+---
+
+### 2. Stocks with Bad Sentiment (Bearish / Negative News)
+* **SpiceJet:** Facing severe financial and operational distress; the Securities Appellate Tribunal (SAT) rejected its appeal against share trading suspension, putting its ₹5,500 crore fundraising at risk and extending flight cancellations.
+* **Infosys, Power Grid, Kotak Mahindra Bank, Adani Ports, Reliance Industries, Bajaj Finance:** Highlighted as major laggards in recent trading sessions with downward index pressure.
+* **Cryptocurrencies (Bitcoin & Ethereum):** Experienced significant sell-offs, with Bitcoin dipping below $45,000 amid macro headwinds, AI financing concerns, and extreme fear in the crypto market.
+* **Global Tech (Nvidia & Oracle):** Suffered pullbacks due to data center financing challenges, chip shipment suspensions, and customer contract declines, weighing on broader global market sentiment.
+
+---
+
+### 3. Stocks with Good Sentiment (Bullish / Positive News)
+* **Tech Mahindra:** Rose to a 52-week high, showing strong outperformance backed by positive management updates and strategic developments.
+* **Kalpataru Projects International (KPIL):** Secured massive new orders worth ₹2,534 crore, boosting its cumulative FY27 order inflows past ₹29,000 crore and prompting management to raise its full-year guidance to ₹35,000 crore.
+* **Le Travenues Technology (ixigo) & Yatra Online:** ixigo announced a major acquisition of a controlling stake in Yatra Online for up to ₹1,081.49 crore, signaling aggressive expansion in the corporate travel and OTA sector.
+* **Sun Pharma, TCS, SBI Life, Eicher Motors, HDFC Life, MphasiS:** Highlighted as top gainers driving market resilience.
+* **AU Small Finance Bank & Ujjivan Small Finance Bank:** Benefiting from major funding agreements (like the $200M ADB loan for AU SFB) and upward revisions in retail deposit interest rates.
+
+---
+
+### 4. Stocks to Keep an Eye On (Investment Advice / Watchlist)
+
+As a Stock Sentiment Analyst, I advise you to keep a close eye on the following stocks for potential opportunities:
+
+1. **Tech Mahindra (TECHM):** 
+   * *Why watch:* Momentum is clearly on its side with a breakout to a 52-week high. Continued institutional buying and strong IT sector tailwinds make it a prime candidate for short- to medium-term momentum plays.
+2. **Kalpataru Projects International (KPIL):** 
+   * *Why watch:* Exceptional order book execution and an upgraded full-year guidance show robust fundamental health. Infrastructure and transmission plays are seeing great traction.
+3. **ixigo (Le Travenues Technology) / Yatra Online:** 
+   * *Why watch:* The merger/acquisition deal marks a massive consolidation event in the Indian online travel space. Monitoring how integration unfolds will provide great insights into the travel-tech sector's growth.
+4. **AU Small Finance Bank (AUBANK):** 
+   * *Why watch:* Backed by fresh international capital (ADB partnership) for green energy and MSME lending, it is positioned well above peers for targeted rural and semi-urban credit expansion.
+
+*Disclaimer: Market investments are subject to market risks. Always conduct your own due diligence or consult a certified financial advisor before making investment decisions.*
