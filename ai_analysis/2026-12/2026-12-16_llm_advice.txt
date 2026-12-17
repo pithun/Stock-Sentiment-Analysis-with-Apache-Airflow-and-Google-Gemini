@@ -1,0 +1,28 @@
+Hello! As your Stock Sentiment Analyst, I have reviewed today's news data. Here is the summarized breakdown and investment advice.
+
+---
+
+### 1. Stocks Mentioned Today
+* **NVIDIA (NVDA)** – The primary focus of financial news regarding the AI boom, market volatility, and corporate governance scandals.
+* **Strategy (STRC / BTC-proxy)** – Mentioned regarding its capital allocation, Bitcoin holdings, and preferred stock adjustments.
+* **Machan International** – Mentioned as a Taiwanese metal cabinet maker starting to trade on Taiwan's emerging stock market.
+* *Note: General index mentions include S&P 500, Nasdaq, Dow Jones, Sensex, and Nifty, alongside banking/financial sector mentions (Lehman Brothers, general commercial banks).*
+
+---
+
+### 2. Stocks with Bad Sentiment
+* **NVIDIA (NVDA):** 
+  * **Why:** Heavy negative sentiment. The stock has crashed roughly 50% from its record high, erasing massive amounts of market value. CEO Jensen Huang is facing intense congressional scrutiny, investigations by the New York and California Attorneys General, and severe reputational damage due to personal scandals and national security concerns over chip leaks to China. Furthermore, President Trump and economists have warned that turbulence in Nvidia could risk triggering a broader economic downturn.
+
+---
+
+### 3. Stocks with Good Sentiment
+* **Machan International:** 
+  * **Why:** Mildly positive/neutral launch sentiment as it prepares to begin trading on Taiwan's emerging stock market at a reference price of NT$42 per share.
+  * *(Note: No major tech or blue-chip stocks are currently displaying strong "good" sentiment today, as the broader market is clouded by fears of an AI bubble, high interest rates, and tech sell-offs).*
+
+---
+
+### 4. Stocks to Keep an Eye On
+* **NVIDIA (NVDA):** 
+  * **Advice:** **Keep a close watch (High Alert).** While Nvidia remains the undisputed powerhouse of the AI infrastructure boom, it is currently in the eye of a massive political, regulatory, and corporate storm. Watch for upcoming congressional hearings involving Commerce Secretary Howard Lutnick, updates on the AG investigations, and executive stability. The extreme volatility presents both high risks of further downside and potential rebound opportunities if leadership issues stabilize and institutional confidence returns.
