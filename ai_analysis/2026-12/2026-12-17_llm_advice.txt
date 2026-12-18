@@ -1,0 +1,75 @@
+Here is your stock sentiment and investment analysis based on today’s news data, formatted clearly for you:
+
+---
+
+### 1. The Stocks Mentioned Today
+Based on the provided news articles, the following specific companies and stock tickers were mentioned:
+
+*   **Micron (MU)**
+*   **Nvidia (NVDA)**
+*   **Apple (AAPL)**
+*   **Oracle (ORCL)**
+*   **SoftBank (9984.T)**
+*   **Kioxia**
+*   **Advantest (6857.T)**
+*   **SK Hynix (000660.KS)**
+*   **State Bank of India / SBI (SBI)**
+*   **Axis Bank (AXISBANK)**
+*   **HDFC Bank (HDFC)**
+*   **Infosys (INFY)**
+*   **Wipro (WIPRO)**
+*   **NTPC (NTPC)**
+*   **Meta (META)**
+*   **Alphabet / Google (GOOGL)**
+*   **Tesla (TSLA)**
+*   **Amazon (AMZN)**
+*   **ON Semiconductor (ON)**
+*   **Advanced Micro Devices / AMD (AMD)**
+*   **Entegris (ENTG)**
+*   **Aramark (ARMK)**
+*   **Arista Networks (ANET)**
+*   **Autodesk (ADSK)**
+*   **Broadcom (AVGO)**
+*   **KLA Corporation (KLAC)**
+*   **Mastercard (MA)**
+*   **Visa (V)**
+*   **Microsoft (MSFT)**
+*   **Moody's (MCO)**
+*   **Palantir (PLTR)**
+*   **Synopsys (SNPS)**
+*   **Bit Origin / Sangrix (SGRIX)**
+
+---
+
+### 2. Stocks with Bad Sentiment
+These stocks faced headwinds, heavy short-selling, regulatory/political scrutiny, or negative news coverage:
+
+*   **Nvidia (NVDA) / AMD (AMD) / ON Semiconductor (ON) / Entegris (ENTG):** While Nvidia enjoyed a relief rally and a positive defense by Commerce Secretary Howard Lutnick, the broader chip sector and these specific names faced intense political scrutiny regarding chip export controls to China, activist short-seller targets (like Muddy Waters targeting Nvidia and Hunterbrook targeting AMD), and record-high short interest from hedge funds.
+*   **Tesla (TSLA):** Faced volatility and a plunge following news that it would *not* merge with SpaceX, baffling investors who anticipated a mega-merger.
+*   **Optimum / Altice USA:** Filed for Chapter 11 bankruptcy protection due to a heavy debt load squeezed by rising interest rates (though the stock saw minor volatility/gains post-filing).
+*   **Bit Origin (Sangrix):** Sued by the U.S. SEC for allegedly hiding insider transactions worth $24.5 million in its financial statements.
+
+---
+
+### 3. Stocks with Good Sentiment
+These stocks enjoyed positive momentum, strong earnings/deals, bullish analyst targets, or successful market debuts:
+
+*   **Micron (MU):** Benefited from a major $8.5 billion chip deal with Apple and positive market anticipation ahead of its earnings.
+*   **Apple (AAPL):** Backed by the aforementioned $8.5 billion chip partnership with Micron and general tech-sector momentum.
+*   **Oracle (ORCL):** Praised for better-than-expected cloud provider earnings that helped boost confidence in the AI trade.
+*   **SoftBank, Kioxia, & Advantest:** Rallied strongly on Asian markets following Wall Street's positive tech-sector momentum.
+*   **Social Worth Technologies (Fibe):** Saw a successful trading debut on the National Stock Exchange of India, rising up to 4.9% following its IPO.
+*   **JPMorgan’s Top 2027 Tech Picks (ARMK, ANET, ADSK, AVGO, KLAC, MA, MSFT, MCO, PLTR, SNPS):** Despite JPMorgan’s overall cautious macroeconomic outlook, these specific equities were highlighted as top buying opportunities with strong fundamentals, pricing power, and attractive entry points (e.g., Broadcom doubling down on AI revenues, Autodesk named top growth pick, and Microsoft favored for cloud/AI demand).
+
+---
+
+### 4. Stocks to Keep an Eye On (Analyst Advice)
+
+If you are looking for stocks to monitor closely, keep your eyes on these three:
+
+1.  **Nvidia (NVDA):** 
+    *   *Why watch:* It remains the epicenter of the entire artificial intelligence trade. Despite facing intense geopolitical scrutiny over China export controls, short-seller activity, and executive drama, it showed incredible resilience with a recent 11% surge and successful political defense hearings. Its trajectory will continue to dictate broader tech market sentiment.
+2.  **Microsoft (MSFT):** 
+    *   *Why watch:* Highlighted by major institutions like JPMorgan as a top pick, Microsoft is benefiting heavily from accelerating cloud infrastructure demand (Azure) and the monetization of AI tools like Copilot. It offers a balance of defensive enterprise strength and aggressive AI growth.
+3.  **Broadcom (AVGO):** 
+    *   *Why watch:* Broadcom's management expects its AI revenues to scale aggressively into 2027 and 2028. Analysts view its market position as durable and less vulnerable to competition than the broader market realizes, making it a crucial bellwether for institutional hardware spending.
