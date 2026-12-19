@@ -1,0 +1,45 @@
+Hello! As your Stock Sentiment Analyst, I have reviewed today’s news data. Here is the summarized breakdown categorized for your investment needs:
+
+---
+
+### 1. Stocks Mentioned Today
+Based on the news reports, the following specific company stocks and cryptocurrencies were highlighted:
+* **Banking & Financials:** SBI (State Bank of India), Axis Bank, HDFC Bank, ICICI Bank, Bajaj Finance, Verizon.
+* **Technology & Semiconductors:** Infosys, Wipro, Nvidia, Apple, AppLovin, Black Box, Micron Technology, Criteo.
+* **Entertainment & Media:** Fox, Comcast, Sphere Entertainment, Take-Two, Disney, Spotify, UMG (Universal Music Group).
+* **Automotive & Infrastructure / Energy / Pharma:** NTPC, IndiGo, Sun Pharma, Dr. Reddy’s Lab, Bharti Airtel, Trent, Hindalco, Orchid Pharma.
+* **Cryptocurrencies:** Bitcoin (BTC), Ether (ETH), Tether (USDT), Solana, Ripple (XRP), Binance Coin (BNB).
+
+---
+
+### 2. Stocks with a Bad Sentiment 🔴
+These stocks faced negative news, regulatory hurdles, downward pressure, or cautious analyst downgrades:
+* **IndiGo:** Faced sharp share drops (down over 2% to 4.5%) amid rising crude oil prices and reports of potential rival venture partnerships.
+* **Verizon:** Downgraded to "underperform" by analysts due to ramping investment costs and challenging growth expectations.
+* **Take-Two, Spotify, & UMG:** Faced headwinds or downgrades (Spotify and UMG to "peer perform") due to memory inflation, console price hikes, and valuation corrections.
+* **Dr. Reddy’s Lab & Bharti Airtel:** Listed among top market laggards/losers during recent trading sessions.
+
+---
+
+### 3. Stocks with a Good Sentiment 🟢
+These stocks enjoyed positive momentum, regulatory breakthroughs, bullish analyst upgrades, or strong market performance:
+* **Nvidia (NVDA):** Despite previous political and regulatory noise, sentiment rebounded sharply after positive congressional testimony cleared the CEO of immediate criminal risk, and high-profile investors like Michael Burry switched to bullish call options. 
+* **Apple (AAPL):** Closed 2026 as the top-performing "Magnificent Seven" stock, buoyed by a 15% annual revenue surge, disciplined capital approaches, and strong positioning as a tech "safe haven."
+* **BSE (Bombay Stock Exchange):** Surged significantly following pricing revisions and brokerage target hikes due to enhanced options liquidity monetization.
+* **Black Box:** Secured a major expanded order worth $140 million (bringing total engagement to $270 million) from a U.S. tier-1 hyperscaler for Texas data centers.
+* **AppLovin:** Received strong backing from multiple Wall Street firms (Mizuho initiated with an "outperform" rating and a $550 target) driven by robust growth in gaming and consumer advertising M&A.
+* **Ether (ETH) & Solana (SOL):** Showed strong technical recovery, surging inflows, and positive social media sentiment compared to a cooling Bitcoin.
+
+---
+
+### 4. Stocks to Keep an Eye On 👀
+As an investor, you should closely monitor these particular stocks for future moves:
+
+1. **Nvidia (NVDA):** 
+   * *Why watch:* It remains a battleground stock. While short-term relief and technical bounces are occurring, ongoing export controls to China and looming board hearings in January 2027 mean volatility will stay high. Watch for breakout levels or sudden regulatory shifts.
+2. **Apple (AAPL):** 
+   * *Why watch:* As it transitions into 2027, Apple's methodical strategy and the upcoming 20th-anniversary iPhone lineup make it a fascinating bellwether for how big tech handles rising component costs (like DRAM) while sustaining double-digit growth.
+3. **BSE Ltd:** 
+   * *Why watch:* With structural fee revisions boosting its earnings profile and strengthening its position relative to the NSE, it has shown impressive momentum and remains a favorite for near-term fundamental growth.
+4. **AppLovin:** 
+   * *Why watch:* Emerging rapidly as a performance advertising and mobile-gaming powerhouse with aggressive M&A strategies, it is drawing heavy institutional backing and is poised for continued expansion.
