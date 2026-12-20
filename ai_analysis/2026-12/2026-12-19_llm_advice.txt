@@ -1,0 +1,47 @@
+Here is your summarized Stock Sentiment and Investment Analysis report based on today’s news data:
+
+---
+
+### 1. The Stocks Mentioned Today
+* **SBI** (State Bank of India)
+* **Axis Bank**
+* **HDFC Bank**
+* **Infosys**
+* **Wipro**
+* **NTPC**
+* **Nvidia** (NVDA)
+* **Intel** (INTC)
+* **Jabil** (JBL)
+* **Berkshire Hathaway** (BRK.A / BRK.B)
+* **Innodata**
+* **Forge Nano Holdings**
+* **Open Text**
+* **Adient**
+* **DLF**
+* **Canara Bank**
+
+---
+
+### 2. Stocks with Bad Sentiment
+* **Open Text:** Described as having a "tough stretch on the market" with its stock price remaining well below levels seen in recent years.
+* **Adient:** Has experienced a multi-year share price slide, leaving investors questioning whether its cash flows justify its current market value.
+* **Canara Bank:** Mentioned in technical analysis as having moved in the opposite direction of expected forecasts, hitting trader stop-losses.
+* **Nvidia (Mixed/Leaning Negative Context):** While heavily discussed for its high valuation, news highlighted regulatory scrutiny, political friction regarding AI chip diffusion rules, and debates over potential government equity stakes/market distortions that introduce considerable volatility and governance concerns.
+
+---
+
+### 3. Stocks with Good Sentiment
+* **Jabil (JBL):** Soared a massive **34.3%** following a blowout earnings report and a massive upward revision to its full-year sales guidance driven by robust AI server demand.
+* **DLF:** Ruling at a crucial technical phase with an underlying bullish outlook, presenting strong breakout potential if it clears key resistance levels.
+* **Nvidia (Positive Fundamental Demand):** Experiencing massive revenue growth driven by unprecedented demand for artificial intelligence servers and infrastructure, despite regulatory headwinds.
+
+---
+
+### 4. Stocks to Keep an Eye On (Investment Advice & Watchlist)
+
+1. **Jabil (NYSE: JBL)**
+   * **Why watch it:** A 34% surge backed by a blowout earnings report and raised AI-driven guidance shows strong fundamental momentum. AI hardware infrastructure continues to be a massive growth engine, making Jabil a strong candidate for continued momentum.
+2. **Nvidia (NASDAQ: NVDA)**
+   * **Why watch it:** Nvidia remains the epicenter of the AI boom, but it is currently facing intense political spotlight, valuation scrutiny, and discussions regarding potential government stakes. Keep a close watch for entry points during volatility, as its long-term growth is tied heavily to global tech trends, but regulatory headlines could cause short-term turbulence.
+3. **DLF (NSE/BSE)**
+   * **Why watch it:** Technically positioned at a critical resistance point (₹878), a breakout above this threshold could trigger a powerful new rally to fresh highs. Traders should monitor price action closely for volatility plays (such as the suggested options strategies).
