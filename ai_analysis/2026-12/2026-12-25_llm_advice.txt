@@ -1,0 +1,57 @@
+Here is the summarized Stock Sentiment Analysis based on today's news data, formatted for your investment review:
+
+---
+
+### 1. The Stocks Mentioned Today
+Based on the provided news articles, the following specific stocks and major tickers were highlighted:
+* **NVDA** (Nvidia)
+* **CME** (CME Group)
+* **IBM** (International Business Machines)
+* **AVGO** (Broadcom)
+* **ECHO** (EchoStar)
+* **NFLX** (Netflix)
+* **FSLR** (First Solar)
+* **WIX** (Wix.com)
+* **MMM** (3M Company)
+* **MEDP** (Medpace)
+* **SPCX** (Space Exploration Technologies / SpaceX - mentioned in relation to Nvidia)
+* **JNJ** (Johnson & Johnson)
+* **ABT** (Abbott Laboratories)
+* **ABBV** (AbbVie)
+* **SLF.TO** (Sun Life Financial)
+* **NIKE** (Nike)
+* **RSKD** (Riskified)
+* **META** (Meta Platforms)
+* **TSLA** (Tesla)
+* *(Other broad mentions include major banks like Bank of America, Capital One, JPMorgan Chase, and Wells Fargo).*
+
+---
+
+### 2. Stocks with Bad Sentiment
+These stocks faced negative year-to-date returns, recent sell-offs, macroeconomic headwinds, or executive/structural challenges as highlighted by analysts:
+* **NVDA (Nvidia):** Down 25% in 2026 due to high volatility and fears regarding circular financing and leadership. *(Note: Some analysts are bullish on the dip, but current sentiment reflects heavy recent downward pressure).*
+* **NFLX (Netflix):** Down 30% on the year, struggling with underwhelming earnings and executive changes (though experts see a future buying opportunity here).
+* **FSLR (First Solar):** Down 42% in 2026, battling tough macroeconomic and federal policy headwinds.
+* **WIX (Wix.com):** Down 43%, with market skepticism regarding whether AI web builders make traditional platforms obsolete.
+* **NIKE (Nike):** Shed a large chunk of market value amid fluctuating sentiment driven by endorsement changes and cost-cutting measures.
+* **ECHO (EchoStar):** Down 5%, heavily dependent on the speculative success or disappointment of its ties to SpaceX.
+
+---
+
+### 3. Stocks with Good Sentiment
+These stocks showed positive momentum, strong earnings/revenue growth, or were highlighted by investing pros as top picks heading into the new year:
+* **CME (CME Group):** Up 17% in 2026, praised for strong competitive advantages, healthy margins, and exclusive index licenses.
+* **AVGO (Broadcom):** Up 15% in 2026, viewed by tech analysts as a primary AI winner well-positioned to take market share.
+* **MMM (3M Company):** Up 16%, backed by strong chart patterns, bullish capital flows, a successful spinoff (Solventum), and a partnership with Amazon.
+* **MEDP (Medpace):** Outperformed the S&P 500 with a positive daily gain of +1.55%.
+* **RSKD (Riskified):** Reported a massive 41% year-over-year surge in quarterly revenue ($115.2M) and is capturing higher market share.
+* **JNJ, ABT, & ABBV:** Highlighted as exceptionally durable healthcare stocks capable of building a resilient portfolio against potential market downturns.
+
+---
+
+### 4. Stocks to Keep an Eye On (Analyst Recommendations)
+If you want to keep a close watch on potential movers based on today’s insights, focus on these three:
+
+1. **NVDA (Nvidia):** Despite its rough 2026 return (-25%) and high volatility, its dominant monopoly status in AI combined with reports of massive chip spending sprees (such as SpaceX's projected $250B AI spending) makes it a prime candidate for a major rebound if valuations bottom out.
+2. **NFLX (Netflix):** Down 30% this year, Netflix has quietly improved its profit margins into the mid-30% range and recently locked down exclusive streaming rights for the 2030 and 2034 World Cup tournaments. This creates an enticing risk-reward entry point for a potential turnaround.
+3. **RSKD (Riskified):** Showing real fundamental momentum with a 41% surge in quarterly revenue and expanding market share in the fraud-prevention online merchant space, making it a strong growth play to monitor outside of Big Tech.
