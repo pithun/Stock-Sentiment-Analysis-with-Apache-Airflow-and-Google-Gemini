@@ -1,0 +1,44 @@
+Here is a summarized analysis of today's stock news, formatted for your investment review:
+
+---
+
+### 1. Stocks Mentioned Today
+* **Major Indices & Benchmarks:** S&P 500, Nasdaq Composite, Dow Jones Industrial Average, Russell / Sensex / Nifty.
+* **Defense & Aerospace:** Lockheed Martin, Northrop Grumman, RTX.
+* **Big Tech & Semiconductors:** Apple, Nvidia, Broadcom, Advanced Micro Devices (AMD), Micron (MU), Samsung, SK Hynix.
+* **Consumer & Retail:** Amazon, Target, Rivian Automotive.
+* **Finance & Crypto-Adjacent:** Strategy (MSTR / STRC), Citigroup.
+* **Entertainment & Gaming:** DraftKings.
+* **Funds & Specific Tickers:** The Herzfeld Caribbean Basin Fund (CUBA), Anjali LabTech Ltd.
+
+---
+
+### 2. Stocks with Bad Sentiment
+* **Rivian Automotive (Slides):** Pressured downwards as broader markets fell following geopolitical tensions (U.S. strikes on Cuba) and strict new chip export limits.
+* **Chipmakers / Semiconductors (Under Pressure):** Although they recovered slightly later in the day, initial sentiment turned negative after President Trump allowed new export controls on advanced computer chips heading to China to proceed.
+* **Microsoft:** Noted as slipping 2.71% year-to-date while lagging behind peers like Apple in efficiency of AI capital expenditures.
+
+---
+
+### 3. Stocks with Good Sentiment
+* **Defense Stocks (Lockheed Martin, Northrop Grumman, RTX):** Outperformed the broader market downturn, registering slight gains amid geopolitical escalations and military strikes.
+* **Apple:** Praised for closing out 2026 on historic financial footing ($5.02 trillion market cap) with massive free cash flow ($133.5 billion) and disciplined, restrained AI spending compared to tech peers.
+* **Target:** Rose more than 2% as investors rotated into defensive consumer staples while the rest of the market slid.
+* **Anjali LabTech Ltd:** Made a remarkable market debut, listing with a premium of nearly 50% above its issue price.
+* **DraftKings:** Edged higher as its prediction-market expansion drew positive investor attention.
+* **Strategy (MSTR):** Maintained strong positioning while executing capital restructuring (raising $300 million via common stock to repurchase preferred shares and fortify cash balances).
+
+---
+
+### 4. Stocks to Keep an Eye On (Investment Advice / Watchlist)
+
+1. **Apple (AAPL):** 
+   * *Why watch:* Apple's massive cash generation and lower valuation relative to its free cash flow make it a fortress asset. However, with its high P/E ratio heading into 2027, monitor whether its hardware and services growth can maintain momentum if competitors' heavy AI spending starts yielding major commercial dividends.
+2. **Semiconductors & Chipmakers (Nvidia, AMD, Broadcom, Micron - MU):** 
+   * *Why watch:* With new U.S. export controls on China taking effect, regulatory headlines will heavily dictate short-term volatility. Micron is also uniquely positioned due to shifting global DRAM market dynamics.
+3. **Defense Sector (Lockheed Martin, Northrop Grumman, RTX):** 
+   * *Why watch:* Geopolitical flare-ups (such as recent U.S. actions involving Cuba and ongoing tensions in the Middle East) provide a reliable catalyst for defense equities whenever broader markets experience risk-off corrections.
+4. **Target (TGT):** 
+   * *Why watch:* If macroeconomic uncertainty and interest rate hikes weigh heavily on the broader market in early 2027, defensive consumer staples like Target serve as a prime indicator of institutional capital rotation toward safety.
+
+*Disclaimer: This summary is compiled strictly from the provided daily news reports for informational purposes and does not constitute formal financial advice. Always perform your own due diligence before making investment decisions.*
