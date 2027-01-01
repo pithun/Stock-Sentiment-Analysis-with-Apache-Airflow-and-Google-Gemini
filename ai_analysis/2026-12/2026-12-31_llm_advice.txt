@@ -1,0 +1,59 @@
+Here is your daily Stock Sentiment Analysis based on today's news data:
+
+---
+
+### 1. The Stocks Mentioned Today
+* **Apple (AAPL)**
+* **Anthropic (ANT)**
+* **OpenAI** *(Private company, but frequently compared and tied to public market discussions)*
+* **Oracle (ORCL)**
+* **NVIDIA (NVDA)**
+* **Broadcom (AVGO)**
+* **Microsoft (MSFT)**
+* **CoreWeave**
+* **Nikon**
+* **Panasonic**
+* **Fujifilm**
+* **Ricoh**
+* **Canon**
+* **Sony**
+* **Tamron**
+* **Tata Consultancy Services (TCS)**
+* **Figma**
+* **Airbnb (ABNB)**
+* **PhonePe** *(Parent/Partner Walmart - WMT)*
+* **Google Pay** *(Alphabet - GOOGL)*
+* **Paytm, Navi, Cred, Amazon Pay (AMZN)**
+
+---
+
+### 2. Stocks with Bad Sentiment
+* **Figma:** Plunged significantly, closing the year at a new 52-week low ($13.69), down 64% for the year and nearly 59% below its IPO price due to squeezed gross margins from heavy AI spending and cooling revenue growth.
+* **Nikon:** Finished 2026 as the only major Japanese camera maker to lose value (down 2.5%), weighed down by sliding imaging revenue, weaker demand in China, and rising part costs.
+* **Tata Consultancy Services (TCS):** Down over 22% in 2026, facing near-term headwinds like rupee appreciation and subdued discretionary spending, with mixed-to-bearish broker ratings (e.g., Citi retaining a Sell rating).
+* **Airbnb (ABNB):** Trading lower due to broader market weakness, rising oil prices, and U.S.–Iran geopolitical tensions negatively impacting travel sentiment.
+* **OpenAI:** Suffering massive operating losses ($13.5 billion in a single quarter), raising serious sustainability questions that ripple into its AI infrastructure suppliers.
+
+---
+
+### 3. Stocks with Good Sentiment
+* **Apple (AAPL):** Closed 2026 as the best-performing "Magnificent Seven" stock, up ~24% for the year with a market cap near $4.9 trillion. It successfully navigated component shortages and a CEO transition better than competitors.
+* **Panasonic:** Saw strong gains (up ~45%), driven by surging demand for energy storage systems in AI data centers and electronic materials, leading to record profits.
+* **Fujifilm:** Climbed 27% on the back of a strong semiconductor materials business and solid instax/X-series camera sales.
+* **Anthropic (ANT):** Maintained a solid profile as a leading AI pure-play with massive public-market funding following its IPO, capturing strong revenue and positive cash flow relative to peers.
+* **PhonePe & Google Pay (Alphabet / Walmart):** Benefited majorly from India’s decision to delay the implementation of the 30% UPI market-share cap deadline to December 2027, securing operational continuity.
+
+---
+
+### 4. Stocks to Keep an Eye On (Investment Advice)
+
+* **Apple (AAPL):** 
+  * *Why watch:* Despite broader market dips and AI-related headwinds, Apple proved its resilience by outperforming the rest of the Magnificent Seven and maintaining a massive $4.9 trillion valuation. Watch how it handles continued hardware demand and AI integration moving into 2027.
+* **NVIDIA (NVDA) & Broadcom (AVGO):** 
+  * *Why watch:* These infrastructure giants are heavily tied to the massive AI buildout and spending commitments of players like OpenAI and Oracle. Keep a close eye on their order books and any shifts in AI capital expenditure, as any slowdown could spark sector-wide volatility.
+* **Figma:** 
+  * *Why watch:* Down heavily from its IPO price, Figma is currently a classic "show-me" story. If management can successfully bring down AI inference costs and reaccelerate growth while scaling its new AI agent, it could present an interesting deep-value turnaround play for aggressive investors.
+* **PhonePe (Walmart - WMT) & Alphabet (GOOGL):** 
+  * *Why watch:* With the regulatory cap delay in India, PhonePe and Google Pay have a clear runway to dominate the digital payments landscape without compliance pressure through 2027, ahead of PhonePe's anticipated IPO. 
+
+*Disclaimer: This summary is based on news sentiment and should not be taken as formal financial or investment advice. Always perform your own due diligence before investing.*
