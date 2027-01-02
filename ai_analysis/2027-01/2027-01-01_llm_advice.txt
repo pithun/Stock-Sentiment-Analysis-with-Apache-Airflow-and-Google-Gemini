@@ -1,0 +1,39 @@
+Here is the summarized Stock Sentiment Analysis based on today's news data, formatted for your investment review:
+
+---
+
+### 1. Stocks Mentioned Today
+The news covers a wide range of global and Indian equities, indices, and crypto assets. The specific company and asset names mentioned include:
+* **Indian Equities & Indices:** SBI, Axis Bank, HDFC Bank, Infosys, Wipro, NTPC, Sensex, Nifty 50, Eicher Motors, Maruti Suzuki, Nestle India, Tata Consumer Products, Tata Motors, Ramkrishna Forgings, Titagarh Rail Systems, Adani Enterprises, Kalpataru Projects International (KPIL), Coal India, Ambuja Cements, ACC, Hexaware Tech, JSW MG Motor India, Mahindra & Mahindra (M&M), Hyundai Motor India, Honda Motorcycle & Scooter, Capital Small Finance Bank, Karur Vysya Bank, Zydus Lifesciences, Sai Silks (Kalamandir), Meesho, L&T Technology Services, KPI Green Energy, Subex, Enviro Infra Engineers, Adani Green Energy, Refex Industries, Alembic Pharma, BSE Limited, BlueStone, ESDS Software Solution, SML Mahindra, Affle 3i, Orient Cement, Force Motors, SpiceJet, Vijaya Diagnostic Centre.
+* **Global & US Equities:** Alphabet (GOOG/GOOGL), Anthropic (ANT), JetBlue Airways (JBLU), PayPal Holdings, Archer-Daniels-Midland (ADM), Coinbase Global (COIN), Constellation Brands, Oracle, Firefly Aerospace, Snap Inc., Ocular Therapeutix, Netflix, Skydance, Disney, Lionsgate, Starz, Comcast, Fox, Perion Network.
+* **Cryptocurrencies & ETFs:** Bitcoin (BTC), Grayscale’s Bitcoin Trust (GBTC), BlackRock’s iShares Bitcoin Trust (IBIT), Fidelity’s Wise Origin Bitcoin Fund (FBTC).
+
+---
+
+### 2. Stocks with Bad Sentiment
+* **Netflix & Skydance:** Suffered massive year-to-date declines of 31.5% and 39% respectively, heavily impacted by economic uncertainty, AI disruption, cord-cutting, and restructuring struggles.
+* **JetBlue Airways (JBLU):** Experienced downward pressure as a sudden spike in fuel/oil prices severely impacted its variable input costs.
+* **Swiggy, Jubilant Foods, BHEL, Lodha, SBI Life, Kotak, and Cipla:** Highlighted as top daily market losers facing downward pressure.
+* **PayPal Holdings, Oracle, Firefly Aerospace, Snap Inc., and Ocular Therapeutix:** Noted for struggling share prices, lagging broader sectors, or facing tough fundamental questions regarding their valuations versus actual sales/cash flows.
+
+---
+
+### 3. Stocks with Good Sentiment
+* **Meesho:** Experienced strong bullish momentum, climbing to a record of ₹296.50 on the NSE amid anticipated healthy earnings and upcoming F&O inclusion.
+* **Disney & Lionsgate:** Saw major annual gains (Disney up 19%, Lionsgate up 43%) driven by strong theme park performance, box office hits, and favorable acquisition/merger chatter.
+* **Starz:** Emerged as a top-performing entertainment stock with a massive 102.7% gain from the beginning of the year, bolstered by fundamental engagement growth.
+* **Automotive Leaders (Maruti Suzuki, Mahindra & Mahindra, Hyundai Motor India):** Garnered positive sentiment due to record-breaking annual sales and strong year-end December numbers.
+* **BSE Limited:** Rose nearly 1% following the implementation of revised, favorable transaction charges on Sensex and Bankex options.
+
+---
+
+### 4. Stocks to Keep an Eye On
+As your Stock Sentiment Analyst, here are the key stocks and assets I advise you to keep on your radar:
+
+1. **Meesho (NSE):** Showing exceptional momentum, breaking records, and preparing for F&O entry. Watch for earnings confirmations to sustain this rally.
+2. **Nvidia & Anthropic (ANT):** Crucial barometers for the AI sector. While Anthropic surged nearly 90% post-IPO, Nvidia faces questions regarding future capital investments and compute gluts, making them high-reward but volatile watchlist items.
+3. **Maruti Suzuki & Mahindra & Mahindra (M&M):** Excellent bellwethers for domestic consumer demand and robust auto sales, though they require close monitoring due to rising crude oil prices and supply chain hiccups.
+4. **Coinbase Global (COIN):** Worth watching as crypto markets project a potential rebound in 2027 following a brutal 2026 bear cycle and shifts in Bitcoin ETF inflows.
+5. **Disney (DIS):** A media giant successfully shifting its core revenue toward streaming and digital centerpieces under new leadership, presenting stable long-term potential. 
+
+*(Disclaimer: Market conditions are currently volatile due to surging crude oil prices and geopolitical tensions in the Middle East. Always perform your own due diligence before investing.)*
